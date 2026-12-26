@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="50" viewBox="0 0 840 50" fill="none" role="img" aria-label="GitHub stats: FOLLOWERS 6, STARS 10, REPOS 8, CONTRIBS 630">
+  
+  <g>
+    <clipPath id="clFOLLOWERS"><rect x="154" y="8" width="135" height="34" rx="8"/></clipPath>
+    <g clip-path="url(#clFOLLOWERS)">
+      <rect x="154" y="8" width="100" height="34" fill="#161B22"/>
+      <rect x="254" y="8" width="35" height="34" fill="#00FF94"/>
+    </g>
+    <rect x="154" y="8" width="135" height="34" rx="8" fill="none" stroke="#21262D"/>
+    <text x="170" y="30" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="12" font-weight="700" letter-spacing="0.5" fill="#8B949E">FOLLOWERS</text>
+    <text x="271.5" y="30" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="13" font-weight="700" fill="#04150D">6</text>
+  </g>
+  <g>
+    <clipPath id="clSTARS"><rect x="301" y="8" width="112" height="34" rx="8"/></clipPath>
+    <g clip-path="url(#clSTARS)">
+      <rect x="301" y="8" width="68" height="34" fill="#161B22"/>
+      <rect x="369" y="8" width="44" height="34" fill="#00FF94"/>
+    </g>
+    <rect x="301" y="8" width="112" height="34" rx="8" fill="none" stroke="#21262D"/>
+    <text x="317" y="30" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="12" font-weight="700" letter-spacing="0.5" fill="#8B949E">STARS</text>
+    <text x="391" y="30" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="13" font-weight="700" fill="#04150D">10</text>
+  </g>
+  <g>
+    <clipPath id="clREPOS"><rect x="425" y="8" width="103" height="34" rx="8"/></clipPath>
+    <g clip-path="url(#clREPOS)">
+      <rect x="425" y="8" width="68" height="34" fill="#161B22"/>
+      <rect x="493" y="8" width="35" height="34" fill="#00FF94"/>
+    </g>
+    <rect x="425" y="8" width="103" height="34" rx="8" fill="none" stroke="#21262D"/>
+    <text x="441" y="30" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="12" font-weight="700" letter-spacing="0.5" fill="#8B949E">REPOS</text>
+    <text x="510.5" y="30" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="13" font-weight="700" fill="#04150D">8</text>
+  </g>
+  <g>
+    <clipPath id="clCONTRIBS"><rect x="540" y="8" width="146" height="34" rx="8"/></clipPath>
+    <g clip-path="url(#clCONTRIBS)">
+      <rect x="540" y="8" width="92" height="34" fill="#161B22"/>
+      <rect x="632" y="8" width="54" height="34" fill="#00FF94"/>
+    </g>
+    <rect x="540" y="8" width="146" height="34" rx="8" fill="none" stroke="#21262D"/>
+    <text x="556" y="30" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="12" font-weight="700" letter-spacing="0.5" fill="#8B949E">CONTRIBS</text>
+    <text x="659" y="30" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="13" font-weight="700" fill="#04150D">630</text>
+  </g>
+</svg>
